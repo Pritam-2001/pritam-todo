@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PRITAM Todo — Styled by Pritam Jana</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app" role="application" aria-labelledby="app-title">
+    <header class="app-header">
+      <div class="logo">
+        <svg viewBox="0 0 24 24" class="logo-svg" aria-hidden="true">
+          <path d="M3 12h18M12 3v18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <h1 id="app-title">PRITAM Todo</h1>
+      </div>
+      <div class="meta">Styled by <span class="author">Pritam Jana</span> ✨</div>
+    </header>
+
+    <section class="card" aria-label="Todo app card">
+      <form id="todo-form" class="add-row" autocomplete="off">
+        <div class="emoji-selector" aria-hidden="false">
+          <button type="button" class="mood-btn" data-emoji="😀" title="Happy">😀</button>
+          <button type="button" class="mood-btn" data-emoji="🔥" title="Energy">🔥</button>
+          <button type="button" class="mood-btn" data-emoji="😴" title="Tired">😴</button>
+          <button type="button" class="mood-btn" data-emoji="🤔" title="Thinking">🤔</button>
+          <button type="button" class="mood-btn" data-emoji="✅" title="Important">✅</button>
+        </div>
+
+        <input id="new-todo" name="todo" type="text" placeholder="Add a new task..." aria-label="Add new task" />
+        <button id="add-button" type="submit" aria-label="Add task">Add</button>
+      </form>
+
+      <div class="controls">
+        <div class="left">
+          <button id="export-btn" class="control-btn" title="Export tasks">📤 Export</button>
+          <label for="import-file" class="control-btn file-label" title="Import tasks">📥 Import
+            <input id="import-file" type="file" accept="application/json" />
+          </label>
+        </div>
+        <div class="right">
+          <button id="clear-completed" class="ghost">🧹 Clear completed</button>
+          <button id="toggle-theme" class="ghost">🌓 Toggle Theme</button>
+        </div>
+      </div>
+
+      <h2 class="list-title">Your Tasks</h2>
+      <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+
+      <div class="card-footer">
+        <div id="left-count" class="count">0 left</div>
+      </div>
+    </section>
+
+    <footer class="brandline">
+      <small>Made with ⚡ by <strong>Pritam Jana</strong> — calm blues & cool vibes.</small>
+    </footer>
+  </main>
+</body>
+</html>
